@@ -2,16 +2,16 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Read-only Bluetooth protocol research for personal smart glasses**
+**Hardware DIY for everyday personal AR glasses: mapping the Bluetooth protocol to build custom features**
 
 ## The idea
 
-Consumer AR glasses ship with narrow companion apps. This study investigates whether non-destructive, read-only protocol observation on personally owned hardware can support a minimal custom text-display client — for showing agent completion alerts, live captions or transit reminders.
+Consumer AR glasses are usually locked to their stock companion apps. This project is straightforward hardware/software **DIY** on the smart glasses I actually wear day to day: understanding the Bluetooth protocol so I can build my own client and add new features — such as agent completion alerts, live lecture captions, transit reminders and custom experiments — without risking hardware damage.
 
-## Safety & ethics boundaries
+## Guardrails while tinkering
 
-- **No bricking, no teardown:** Bluetooth protocol layer only; no firmware flashing, no OTA or factory-recovery commands, no hardware disassembly.
-- **Read-only first:** observe advertising packets and GATT structure before sending any reversible display message.
+- **Keep the glasses intact:** work at the Bluetooth protocol layer only — no firmware flashing, no OTA or factory-recovery commands and no physical teardown.
+- **Read before writing:** inspect advertising packets and GATT characteristics first so only understood, reversible display and control frames are sent.
 - **No redistribution:** proprietary companion apps, firmware images and raw packet captures stay private.
 
 ## Progress
