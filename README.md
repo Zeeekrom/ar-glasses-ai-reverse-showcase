@@ -17,6 +17,7 @@ Consumer AR glasses are usually locked to their stock companion apps. This proje
 ## Progress
 
 - **14 November 2026:** completed initial BLE advertising scan and read-only GATT enumeration on personal hardware.
+- **Next:** custom text display.
 
 ## Status
 
