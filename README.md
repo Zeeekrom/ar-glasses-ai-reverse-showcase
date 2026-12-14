@@ -4,6 +4,8 @@
 
 **Hardware DIY for everyday personal AR glasses: mapping the Bluetooth protocol to build custom features**
 
+> **Reading room (invite only):** fuller design notes, diagrams, data and selected code excerpts. [Sign in with your email →](https://invite.evanh.dev/t1-3/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+
 ## The idea
 
 Consumer AR glasses are usually locked to their stock companion apps. This project is straightforward hardware/software **DIY** on the smart glasses I actually wear day to day: understanding the Bluetooth protocol so I can build my own client and add new features without risking hardware damage.
