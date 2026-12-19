@@ -2,7 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Hardware DIY for everyday personal AR glasses: mapping the Bluetooth protocol to build custom features**
+**Hardware DIY for everyday personal AR glasses: mapping the Bluetooth protocol to build custom features**. **Research**: read-only so far; my own code has not written any data to the glasses yet.
+
+| | |
+|---|---|
+| **Problem** | My AR glasses only work with the maker's app, so the features I want (a line on the glasses when a long job finishes, live captions in class, bus alerts) are not there. They are the pair I wear every day, so they must not be bricked. |
+| **What I built** | A careful, read-only look at how the glasses talk to my phone over Bluetooth: scanning, listing what the glasses offer, and comparing the logs line by line with open community notes on the previous model. The route has 4 steps and 2 are done. No firmware flashing, no opening the glasses. It builds on the open-source Python Bluetooth library bleak (MIT), Nordic's free nRF Connect tool and that community research. |
+| **Key choice** | Work only at the Bluetooth protocol layer, and write the experiment record before every action instead of probing freely, because this is the pair I wear every day and a mistake could brick it. Only methods and conclusions are published, never device addresses, raw logs or captures. |
+| **Results** | 2 of 4 steps done on 14 November 2026: the glasses' Bluetooth transport layer matches the previous generation's, and there are 9 data channels under the main service, 5 of them new. Data my own code has written to the glasses: 0. Not yet checked: the encrypted handshake and the app-level messages. |
+| **My part, AI's part** | AI (Claude Code) ran the feasibility assessment, wrote the read-only scanning and log-reading tools, checked the logs against the older model's documents, and labelled every claim as verified, sourced or guessed. I set the spec and the rules, decided how each result is checked, and accepted or rejected every change. |
+| **What went wrong, and limits** | One early guess ("the glasses are paired with another phone") was proved wrong by the next experiment's log and corrected the same night. Limits: only the transport layer is checked; nothing has been sent to the glasses, and the planned custom text display has not started. |
+| **Tools** | Python · bleak · nRF Connect · Android Bluetooth log · Claude Code |
 
 > [!IMPORTANT]
 > **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
