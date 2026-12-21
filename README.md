@@ -14,10 +14,7 @@
 | **What went wrong, and limits** | One early guess ("the glasses are paired with another phone") was proved wrong by the next experiment's log and corrected the same night. Limits: only the transport layer is checked; nothing has been sent to the glasses, and the planned custom text display has not started. |
 | **Tools** | Python · bleak · nRF Connect · Android Bluetooth log · Claude Code |
 
-> [!IMPORTANT]
-> **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
->
-> [![Request access](https://img.shields.io/badge/Request%20access-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already approved? Sign in →](https://img.shields.io/badge/Already%20approved%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/t1-3/)
+> A fuller write-up of this project (design notes, diagrams, data and selected code) comes with my job applications, or [ask me for it](https://invite.evanh.dev/request/).
 
 ## The idea
 
