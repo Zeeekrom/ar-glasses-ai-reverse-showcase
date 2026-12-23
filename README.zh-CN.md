@@ -2,7 +2,7 @@
 
 [![English](https://img.shields.io/badge/English-9e9e9e?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-1B5E20?style=flat-square)](README.zh-CN.md)
 
-**给我每天戴的 AR 眼镜写一个自己的手机 App：实时字幕、翻译，还有对话没结束就能给出回答的 AI。** **原型**：主要功能 2026 年 12 月 23 日第一次在真眼镜上试过，还没有天天用。
+**给我每天戴的 AR 眼镜写一个自己的手机 App：实时字幕、翻译，还能对着眼镜问 AI。** **原型**：主要功能 2026 年 12 月 23 日第一次在真眼镜上试过，还没有天天用。
 
 | | |
 |---|---|

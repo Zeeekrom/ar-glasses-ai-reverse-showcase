@@ -2,7 +2,7 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**A phone app of my own for the AR glasses I wear every day: live captions, translation and an AI that answers while the conversation is still going.** **Prototype**: the main features were first tried on the real glasses on 23 December 2026; I do not use it daily yet.
+**A phone app of my own for the AR glasses I wear every day: live captions, translation, and an AI to ask through the glasses.** **Prototype**: the main features were first tried on the real glasses on 23 December 2026; I do not use it daily yet.
 
 | | |
 |---|---|
