@@ -9,7 +9,7 @@
 | **Problem** | My AR glasses only work with the maker's app. When I am helping someone, I want what they say to become text by itself and an AI's answer to appear on the spot, with no typing. The official app cannot do that. They are the pair I wear every day, so they must not be broken. |
 | **What I built** | A phone app: live captions and translation on the lens; when the other person asks something, an AI puts one English sentence I can say on the lens, with the meaning in Chinese and any steps on the phone. I can also ask it like a chat, by typing or sending photos, and it searches the web when it has to and names its sources. There is a voice assistant, a teleprompter, notifications and navigation too. Each conversation is saved as a transcript and tidied up on request. Chinese interface, with an English option. |
 | **Key choice** | No firmware flashing and no opening the glasses: the app only uses windows the glasses already have. The lens gets one sentence that can be said as it is, and anything longer stays on the phone, because there is no time to read in a conversation. I choose when the AI answers: only when I press, or by itself once the other person has asked. |
-| **Results** | On the real glasses: a translation 0.6 to 1.6 seconds after a sentence ends (23 December); in a conversation, an AI answer 1.0 to 1.6 seconds after a press, with the captions carrying on; on the phone, about 3.5 seconds for a typed question and about 6.5 for a photo or a web search (24 December). All 343 automated tests pass. |
+| **Results** | On the real glasses: a translation 0.6 to 1.6 seconds after a sentence ends (23 December); in a conversation, an AI answer 1.0 to 1.6 seconds after a press, with the captions carrying on; on the phone, about 3.5 seconds for a typed question and about 6.5 for a photo or a web search (24 December). Chinese in the earphones 5.8 seconds after a sentence ends on average, which is still too slow (25 December). All 362 automated tests pass. |
 | **My part, AI's part** | AI (Claude Code) did the research, wrote the code and tests, and read the logs to find causes. I set the needs, the rules and the priorities, wore the glasses, and tried each version before it counted as working. |
 | **What went wrong, and limits** | Not yet tried with a real person across a table, so how well it answers by itself, or tells my voice from the other person's, in a real conversation is unknown; telling voices apart has only been measured with computer-made voices. At first the AI's answers were too long and began by explaining the question; now it is one sentence. The glasses restarted twice during testing and recovered by themselves; both causes were fixed. Navigation only has driving icons so far. Recognition, translation and answers need the internet. |
 | **Tools** | Android (Java) · cloud speech recognition · Claude · Claude Code · open-source projects listed at the end |
@@ -36,7 +36,8 @@ Consumer AR glasses are usually locked to their stock companion apps. This is a 
 - **14 November 2026:** a first, read-only look at the glasses.
 - **23 December 2026:** the app connected to the glasses for the first time; captions, translation, the voice assistant and the teleprompter were tried on them the same day.
 - **24 December 2026:** the AI can answer in the middle of a conversation, by a press, by typing or with photos; transcripts can come with a recording and be backed up to my own cloud drive.
-- **Next:** a real person across a table, to see how well the automatic answers and telling voices apart work.
+- **25 December 2026:** the same app also works with ordinary earphones and no glasses: it hears another language and reads the Chinese into my ear. It worked on the first full try, but it is slow.
+- **Next:** make the earphones faster; then a real person across a table, to see how well the automatic answers and telling voices apart work.
 
 ## Status
 
@@ -46,6 +47,6 @@ If you are building something for smart glasses too, I would love to compare not
 
 **Open-source projects used:** a community client for smart glasses by Panny777 (MIT) and bleak (MIT), each under its own licence.
 
-Last updated 24 December 2026. An independent personal project, not affiliated with or endorsed by any device vendor.
+Last updated 25 December 2026. An independent personal project, not affiliated with or endorsed by any device vendor.
 
 © 2026 AR Glasses AI Reverse. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted. It may not be scraped, bulk-downloaded or used to train or evaluate AI models. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
