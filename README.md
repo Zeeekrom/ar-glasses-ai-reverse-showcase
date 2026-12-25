@@ -46,7 +46,11 @@ Glasses, earphones and bands are usually locked to their makers' companion apps.
 - **24 December 2026:** the AI can answer in the middle of a conversation, by a press, by typing or with photos; transcripts can come with a recording and be backed up to my own cloud drive.
 - **25 December 2026:** the same app also works with earphones and no glasses: it hears another language and reads me the Chinese; I say something in Chinese and it reads me the English to say; two taps, and the AI answers what was just said. I tried it many times in one day, and each time fixed what had gone wrong. Battery of each side, finding the earphones, sound presets and Claude's progress on my computer, read out to me, came the same day.
 - **Evening of 25 December 2026:** the band's health page, calls and watch face were written, checked on a computer and put on my phone; they have not been tried on the real band yet. One device had become several, so the project was renamed “Hardware AI Reverse”.
-- **Next:** try the band part on the real band, one thing at a time; decide what three taps on the earphones should do (they are recognised, but not connected to anything yet); then a real person across a table, to see how well the automatic answers and telling voices apart work.
+- **Next:** try the band part on the real band, one thing at a time; three taps on the earphones are recognised now, and the plan is translation on the left and the AI assistant on the right, once I know whether the two sides can be told apart; then a real person across a table, to see how well the automatic answers and telling voices apart work.
+
+## An idea for later
+
+Only an idea so far, nothing started: **giving old devices a second life**. Pick up a piece of second-hand hardware that still works, or take one that somebody would like to use again, and use AI to add one new feature they would really use, without changing the hardware. It is forward-deployed engineering on a very small scale: find out what the person needs, then build it with them. Only devices that are mine, or whose owner agrees.
 
 ## Status
 
