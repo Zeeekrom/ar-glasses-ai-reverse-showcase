@@ -21,6 +21,10 @@
 | **What went wrong, and limits** | At first the AI's answers were too long and began by explaining the question; now it is one sentence. The glasses restarted twice during testing and recovered by themselves; both causes were fixed. Limits: not yet tried with a real person across a table, so how well it answers by itself, or tells my voice from the other person's, in a real conversation is unknown; telling voices apart has only been measured with computer-made voices. Sleep on the band has not been compared with a real night yet. Recognition, translation and answers need the internet. |
 | **Tools** | Android (Java) · cloud speech recognition · Claude · Claude Code |
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >
