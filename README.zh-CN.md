@@ -4,6 +4,11 @@
 
 **我自己写的一个手机 App，管好几样我每天用的设备。AR 眼镜：别人说话时出字幕、译文和提示，帮我听懂、接上话；打开之前先问对方。耳机：不戴眼镜也能听翻译、问 AI。智能手环：手机通知、AI 做完了叫我、健康记录，不经过厂家的 App。** **原型**：三样都在 2026 年 12 月上过真机，还没有天天用。
 
+<p align="center">
+  <a href="https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/"><img src="film/preview.jpg" width="720" alt="短片封面：一个 App，管眼镜、耳机和手环"></a><br>
+  <b><a href="https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/">▶ 看短片</a></b> · 1:38 · 英文旁白，可开字幕
+</p>
+
 | 设备 | 能做什么 | 做到哪了 |
 |---|---|---|
 | **AR 眼镜** | 实时字幕和翻译、对话中 AI 帮答、语音助理、提词器、通知、导航 | 真机上用过 |

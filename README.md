@@ -4,6 +4,11 @@
 
 **One phone app of my own for several devices I use every day. AR glasses: captions, translation and hints while someone talks, to help me follow and keep up; I ask the other person before turning it on. Earphones: translation and the AI without the glasses. A smart band: notifications, a call when an AI has finished, and health records, without the maker's app.** **Prototype**: all three were tried on the real devices in December 2026. I do not use any of it daily yet.
 
+<p align="center">
+  <a href="https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/"><img src="film/preview.jpg" width="720" alt="Film cover: one app for the glasses, the earphones and the band"></a><br>
+  <b><a href="https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/">▶ Watch the film</a></b> · 1:38 · narrated, captions available
+</p>
+
 | Device | What it does | How far it is |
 |---|---|---|
 | **AR glasses** | Live captions and translation, AI answers in a conversation, a voice assistant, a teleprompter, notifications, navigation | Used on the real glasses |
