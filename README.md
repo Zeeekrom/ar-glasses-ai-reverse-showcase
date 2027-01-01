@@ -57,10 +57,6 @@ Glasses, earphones and bands are usually locked to their makers' companion apps.
 - **Before joining the one app:** a pretend band sent 320,000 pieces of nonsense, and one of them did crash it. Now trouble with the band only disconnects it and connects it again, and the earphones carry on.
 - **Health report** (29 December): the program works out every number, and the AI only puts them into words. The AI's first answer did not pass the check and was sent back; the second one did.
 
-## An idea for later
-
-Only an idea so far, nothing started: **giving old devices a second life**. Pick up a piece of second-hand hardware that still works, or take one that somebody would like to use again, and use AI to add one new feature they would really use, without changing the hardware. It is forward-deployed engineering on a very small scale: find out what the person needs, then build it with them. Only devices that are mine, or whose owner agrees.
-
 ## Status
 
 Prototype, tested by one person on one pair of glasses, one pair of earphones and one band. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
